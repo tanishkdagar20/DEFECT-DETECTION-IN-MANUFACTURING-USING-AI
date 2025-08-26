@@ -77,12 +77,6 @@ CUDA 11.0+ (for GPU acceleration)
 Docker (optional)
 ```
 
-### Clone Repository
-```bash
-git clone https://github.com/your-username/ai-defect-detection.git
-cd ai-defect-detection
-```
-
 ### Install Dependencies
 ```bash
 pip install -r requirements.txt
@@ -194,17 +188,6 @@ The included web application provides:
 - **Historical Analytics**: Trend analysis and reporting
 - **Model Comparison**: Side-by-side AI model performance
 
-Access the demo: [Live Application](https://ppl-ai-code-interpreter-files.s3.amazonaws.com/web/direct-files/569a9d087089a946904073cc8e3964b9/987f4f85-96c9-4e77-9e6f-ff5993ef3f2e/index.html)
-
-## 🔮 Future Enhancements
-
-- [ ] **3D Defect Detection**: Depth camera integration
-- [ ] **Predictive Maintenance**: AI-driven equipment monitoring  
-- [ ] **Multi-modal Sensing**: Thermal, ultrasonic, and visual fusion
-- [ ] **Explainable AI**: Model decision transparency
-- [ ] **Edge AI Optimization**: ARM/NVIDIA Jetson deployment
-- [ ] **Blockchain Integration**: Quality audit trail
-
 ## 📊 Results & Visualizations
 
 ### Defect Detection Examples
@@ -217,40 +200,8 @@ Access the demo: [Live Application](https://ppl-ai-code-interpreter-files.s3.ama
 - Quality improvement across automotive, electronics, and pharmaceutical sectors
 - Cost savings of $2.3M annually through automated inspection
 
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit changes (`git commit -m 'Add amazing feature'`)
-4. Push to branch (`git push origin feature/amazing-feature`)
-5. Open Pull Request
-
-### Development Guidelines
-- Follow PEP 8 style guidelines
-- Add unit tests for new features
-- Update documentation for API changes
-- Test on multiple datasets before submitting
-
-## 📜 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 🙏 Acknowledgments
-
-- **Kaggle Datasets**: PCB Defects, Manufacturing Defects, Casting Products
-- **Research Papers**: CNN-based defect detection methodologies
-- **Open Source Libraries**: TensorFlow, OpenCV, YOLO implementations
-- **Industrial Partners**: Manufacturing validation and testing
-
 ## 📞 Contact & Support
 
-- **Author**: [Your Name]
-- **Email**: your.email@example.com
-- **LinkedIn**: [Your LinkedIn Profile]
-- **Project Issues**: [GitHub Issues](https://github.com/your-username/ai-defect-detection/issues)
-
----
-
-⭐ **Star this repository if you found it useful!**
-
-*Built with ❤️ for modern manufacturing quality control*
+- **Author**: TANISHK DAGAR
+- **Email**: tanishkdagar2024@gmail.com
+- **LinkedIn**: www.linkedin.com/in/tanishk-dagar-j20022006
