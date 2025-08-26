@@ -1,0 +1,13 @@
+Dataset Name,Industry Domain,Number of Images,Defect Categories,Image Format,Data Source,Annotation Type,Real-time Suitability
+Jar Lids Defects,Food & Packaging,"168 images, 1859 jar lids","Intact vs Damaged (962 intact, 897 damaged)",RGB images,Kaggle,"Bounding boxes, classification labels",High - Simple binary classification
+PCB Defects,Electronics Manufacturing,1386 images,"6 types: Missing hole, Mouse bite, Open circuit, Short, Spur, Spurious copper",RGB images,Kaggle,"Bounding boxes, defect classification",High - Well-defined defect types
+Mixed-type Wafer Defects,Semiconductor Manufacturing,Mixed dataset sizes,Multiple wafer defect types,Grayscale/RGB,Kaggle/University Research,Classification and localization,Medium - Complex wafer patterns
+Pill Defects Dataset,Pharmaceutical Manufacturing,Several hundred images,Normal vs Defective pills,RGB images,Kaggle/GitHub,Binary classification labels,High - Binary classification
+Casting Product Images,Metal Casting,Real-life dataset,OK vs Defective casting products,RGB images,Kaggle,Binary classification,High - Binary classification
+Few Shot Industrial Defects,General Industrial,"20 products, multiple datasets",Multiple defect types across 20 products,RGB images,Kaggle,Multi-class classification,Medium - Multiple product types
+Surface Defect Detection,General Surface Inspection,Various sizes,"Cracks, scratches, surface irregularities",RGB/Grayscale,Kaggle,"Segmentation masks, bounding boxes",Medium - Complex surface analysis
+Manufacturing Defects (Simulated),General Manufacturing,Simulated data,"Corrosive, dent, scratch types",RGB images,Kaggle,"Multi-class labels (corrosive, dent, scratch)",High - Clear defect categories
+Magnetic Tile Defects,Electronics/Magnetic Components,Various sizes,Magnetic tile surface defects,RGB images,Research Datasets,Classification and segmentation,Medium - Surface pattern analysis
+Bridge Cracks Images,Infrastructure/Construction,Various crack images,Bridge cracks and structural defects,RGB/Grayscale,Kaggle,Segmentation masks for cracks,Low - Complex crack detection
+MVTE-AD,Industrial (Multi-domain),Large dataset,Various industrial defects,Various formats,Research/Academic,Various annotation types,Medium - Diverse defect types
+KolektorSDD,Electronics Manufacturing,Several hundred images,Surface defects on electronic components,RGB images,Research/Academic,Bounding boxes and classification,High - Electronic component defects

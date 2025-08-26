@@ -1,0 +1,11 @@
+Architecture,Primary Use Case,Processing Speed,Accuracy (%),Parameters,Memory Requirements,Training Time,Edge Deployment,Multi-Class Support
+CNN (Convolutional Neural Network),Binary classification (Defective/Non-defective),Medium,97-99,Moderate,Medium,Medium,Good,Limited
+YOLO (You Only Look Once),Real-time multi-defect detection and localization,Very Fast (Real-time),95-98,Moderate,Medium,Fast,Excellent,Excellent
+Faster R-CNN,High-accuracy object detection,Slow,98-99.5,High,High,Long,Poor,Good
+Mask R-CNN,Defect detection with instance segmentation,Slow,95.7,Very High,Very High,Very Long,Poor,Excellent
+VGG16 Enhanced,Surface defect classification,Medium,98-99.5,High,High,Long,Fair,Good
+AlexNet,General defect classification,Fast,97.6,Moderate,Medium,Medium,Good,Limited
+YOLOv8,Real-time multi-class defect detection,Very Fast (79 FPS),97.4-99.3,Moderate,Medium,Fast,Excellent,Excellent
+T-CNN (Tensor CNN),Parameter-efficient defect detection,Fast,99.4,Very Low (15x fewer),Low,Very Fast (4-19% faster),Excellent,Good
+ResNet,Deep feature extraction for complex defects,Medium,97-99,Very High,High,Very Long,Poor,Good
+EfficientNet,Efficient defect detection with fewer parameters,Fast,96-98,Low to Moderate,Low to Medium,Medium,Excellent,Good
